@@ -1,4 +1,4 @@
-markdown# HackerRank - Orchestrate December 26
+Markdown# HackerRank - Orchestrate December 26
 
 Campaign budget allocator built for the HackerRank Orchestrate Hackathon.
 
