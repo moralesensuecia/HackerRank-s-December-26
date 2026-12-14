@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+output_test_llm.csv
+output_test_llm.cs
+test_*.py
+.venv/
